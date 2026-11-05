@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm MohammadHossein Saghafi
 
-<!--
-**saghafiaa120-ai/saghafiaa120-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**🐍 Python Developer | Full-Stack Web Developer**
 
-Here are some ideas to get you started:
+I've been learning and working in software development for **1.5 years**, building projects and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 💻 Interested in Python and Web Development
+- ⚙️ Working with Flask and MySQL
+- 🌱 Always learning and improving my skills
+- 🛠️ Building practical projects and web applications
+
+### 🧰 Tech Stack
+
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Backend:** Flask
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### 📌 Featured Project
+
+**[Ketab-be-Ketab](https://github.com/saghafiaa120-ai/ketabbeketab)**
+
+A book-sharing platform that helps people lend and borrow books.
+
+---
+
+### 🇮🇷 درباره من
+
+من محمدحسین ثقفی هستم؛ حدود یک سال و نیم است که وارد دنیای برنامه‌نویسی شده‌ام و روی توسعه وب و پروژه‌های کاربردی کار می‌کنم.
+
+*Building, learning, and improving — one project at a time.*
