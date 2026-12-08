@@ -13,7 +13,7 @@ I've been learning and working in software development for **1.5 years**, buildi
 
 ### 🧰 Tech Stack
 
-- **Languages:** Python, JavaScript, HTML, CSS
+- **Languages:** Python, JavaScript, HTML, CSS , Rust
 - **Backend:** Flask
 - **Database:** MySQL
 - **Tools:** Git, GitHub, VS Code
