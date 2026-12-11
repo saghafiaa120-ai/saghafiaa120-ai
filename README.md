@@ -1,6 +1,10 @@
 # Hi, I’m MohammadHossein Saghafi 👋
 
+![Illustrated coding banner for MohammadHossein Saghafi](assets/profile-banner.svg)
+
 I build Persian-first web apps, Telegram bots, and browser games with **Python, Flask, MySQL, and JavaScript**.
+
+![Animated highlights for web apps, Telegram bots and browser games](assets/profile-motion.svg)
 
 ## Featured projects
 
