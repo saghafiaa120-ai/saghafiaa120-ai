@@ -1,33 +1,25 @@
-# 👋 Hi, I'm MohammadHossein Saghafi
+# Hi, I’m MohammadHossein Saghafi 👋
 
-**🐍 Python Developer | Full-Stack Web Developer**
+I build Persian-first web apps, Telegram bots, and browser games with **Python, Flask, MySQL, and JavaScript**.
 
-I've been learning and working in software development for **1.5 years**, building projects and exploring new technologies.
+## Featured projects
 
-### 🚀 About Me
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Ketab-be-Ketab](https://github.com/saghafiaa120-ai/ketabbeketab) | A Persian book-sharing platform for discovering books and managing loan and purchase requests. | Python · Flask · MySQL |
+| [DarkCity](https://github.com/saghafiaa120-ai/DarkCity) | An offline Mafia party game that runs on one phone and manages secret roles, night turns, and voting. | HTML · CSS · JavaScript |
+| [Helli Bot](https://github.com/saghafiaa120-ai/Helli-bot) | A Persian Telegram bot for group moderation, message statistics, and group games. | Python · aiogram · pytest |
 
-- 💻 Interested in Python and Web Development
-- ⚙️ Working with Flask and MySQL
-- 🌱 Always learning and improving my skills
-- 🛠️ Building practical projects and web applications
+### DarkCity preview
 
-### 🧰 Tech Stack
-
-- **Languages:** Python, JavaScript, HTML, CSS , Rust
-- **Backend:** Flask
-- **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code
-
-### 📌 Featured Project
-
-**[Ketab-be-Ketab](https://github.com/saghafiaa120-ai/ketabbeketab)**
-
-A book-sharing platform that helps people lend and borrow books.
+[![DarkCity game home screen](https://raw.githubusercontent.com/saghafiaa120-ai/DarkCity/main/screens/home.png)](https://github.com/saghafiaa120-ai/DarkCity)
 
 ---
 
-### 🇮🇷 درباره من
+## دربارهٔ من
 
-من محمدحسین ثقفی هستم؛ حدود یک سال و نیم است که وارد دنیای برنامه‌نویسی شده‌ام و روی توسعه وب و پروژه‌های کاربردی کار می‌کنم.
+من محمدحسین ثقفی‌ام. وب‌اپ، ربات و بازی مرورگری فارسی می‌سازم و روی تجربهٔ کاربری راست‌به‌چپ و تست منطق برنامه کار می‌کنم.
 
-*Building, learning, and improving — one project at a time.*
+- **[کتاب‌به‌کتاب](https://github.com/saghafiaa120-ai/ketabbeketab):** امانت و خریدوفروش کتاب با پنل کاربری و پیگیری درخواست‌ها.
+- **[دارک‌سیتی](https://github.com/saghafiaa120-ai/DarkCity):** بازی مافیای آفلاین، روی یک گوشی و بدون نیاز به راوی.
+- **[حلی‌بات](https://github.com/saghafiaa120-ai/Helli-bot):** مدیریت گروه تلگرام، آمار پیام‌ها و بازی‌های گروهی.
