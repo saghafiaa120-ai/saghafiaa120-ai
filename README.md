@@ -22,4 +22,4 @@ I build Persian-first web apps, Telegram bots, and browser games with **Python, 
 
 - **[کتاب‌به‌کتاب](https://github.com/saghafiaa120-ai/ketabbeketab):** امانت و خریدوفروش کتاب با پنل کاربری و پیگیری درخواست‌ها.
 - **[دارک‌سیتی](https://github.com/saghafiaa120-ai/DarkCity):** بازی مافیای آفلاین، روی یک گوشی و بدون نیاز به راوی.
-- **[حلی‌بات](https://github.com/saghafiaa120-ai/Helli-bot):** مدیریت گروه تلگرام، آمار پیام‌ها و بازی‌های گروهی.
+- **[هلیبات](https://github.com/saghafiaa120-ai/Helli-bot):** مدیریت گروه تلگرام، آمار پیام‌ها و بازی‌های گروهی.
