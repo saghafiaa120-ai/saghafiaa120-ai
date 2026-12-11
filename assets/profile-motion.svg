@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="76" viewBox="0 0 660 76" role="img" aria-labelledby="title">
+<title id="title">Animated highlights for web apps, Telegram bots and browser games</title>
+<style>@media (prefers-reduced-motion: reduce) { .pulse { display: none; } }</style>
+<rect x="1" y="1" width="658" height="74" rx="17" fill="#171a34" stroke="#62588f"/>
+<g fill="none" stroke="#62588f" stroke-width="2"><path d="M31 53h598"/><circle cx="110" cy="53" r="4"/><circle cx="330" cy="53" r="4"/><circle cx="550" cy="53" r="4"/></g>
+<g fill="#f3efff" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="600"><text x="110" y="34">Web apps</text><text x="330" y="34">Telegram bots</text><text x="550" y="34">Browser games</text></g>
+<g class="pulse" fill="#62e7ce"><circle cx="110" cy="53" r="5"><animate attributeName="cx" values="110;110;330;330;550;550;110" keyTimes="0;.19;.29;.48;.58;.77;1" dur="6s" repeatCount="indefinite"/></circle></g>
+</svg>
