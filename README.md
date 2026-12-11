@@ -10,10 +10,6 @@ I build Persian-first web apps, Telegram bots, and browser games with **Python, 
 | [DarkCity](https://github.com/saghafiaa120-ai/DarkCity) | An offline Mafia party game that runs on one phone and manages secret roles, night turns, and voting. | HTML · CSS · JavaScript |
 | [Helli Bot](https://github.com/saghafiaa120-ai/Helli-bot) | A Persian Telegram bot for group moderation, message statistics, and group games. | Python · aiogram · pytest |
 
-### DarkCity preview
-
-[![DarkCity game home screen](https://raw.githubusercontent.com/saghafiaa120-ai/DarkCity/main/screens/home.png)](https://github.com/saghafiaa120-ai/DarkCity)
-
 ---
 
 ## دربارهٔ من
