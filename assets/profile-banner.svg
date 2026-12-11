@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title">
+<title id="title">MohammadHossein Saghafi — Persian-first web apps, bots and browser games</title>
+<defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#111936"/><stop offset="1" stop-color="#28224e"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#b9acff" opacity=".22"/></pattern></defs>
+<rect width="1000" height="250" rx="22" fill="url(#background)"/><rect width="1000" height="250" rx="22" fill="url(#dots)"/>
+<path d="M56 59h54" stroke="#62e7ce" stroke-width="4" stroke-linecap="round"/>
+<text x="54" y="115" fill="#fff" font-family="system-ui,sans-serif" font-size="39" font-weight="700">MohammadHossein Saghafi</text>
+<text x="56" y="153" fill="#d9d4f7" font-family="system-ui,sans-serif" font-size="22">Persian-first apps, bots &amp; browser games</text>
+<text x="56" y="199" fill="#82efdb" font-family="monospace" font-size="18">Python / Flask / MySQL / JavaScript</text>
+<rect x="675" y="46" width="269" height="164" rx="15" fill="#14182f" stroke="#7467af" stroke-width="2"/>
+<path d="M675 80h269" stroke="#473d72"/>
+<circle cx="695" cy="63" r="4" fill="#ffa1b8"/><circle cx="710" cy="63" r="4" fill="#ffd58d"/><circle cx="725" cy="63" r="4" fill="#62e7ce"/>
+<g fill="none" stroke-linecap="round" stroke-width="5"><path d="M703 107h42m12 0h105m-139 23h89m-89 23h51m12 0h57m-140 24h87" stroke="#a99aff"/><path d="M825 130h86m-55 23h29" stroke="#62e7ce"/></g>
+</svg>
