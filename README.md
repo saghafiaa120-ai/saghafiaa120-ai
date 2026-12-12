@@ -8,6 +8,14 @@ I build Persian-first web apps, Telegram bots, and browser games with **Python, 
 
 ## Featured projects
 
+<p align="center">
+  <a href="https://github.com/saghafiaa120-ai/ketabbeketab"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/ketabbeketab/main/static/images/logo.png" alt="کتاب‌به‌کتاب" title="کتاب‌به‌کتاب" width="76" height="76"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/saghafiaa120-ai/DarkCity"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/DarkCity/main/assets/icon-192.png" alt="دارک‌سیتی" title="دارک‌سیتی" width="76" height="76"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/saghafiaa120-ai/media-player"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/media-player/main/assets/latte-logo.png" alt="Latte Music" title="Latte Music" width="76" height="76"></a>
+</p>
+
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [Latte Music](https://github.com/saghafiaa120-ai/media-player) · [Download for Windows](https://github.com/saghafiaa120-ai/media-player/releases/latest) | A local music player with library search, playlists, and a 10-band equalizer. | Rust · JavaScript |
