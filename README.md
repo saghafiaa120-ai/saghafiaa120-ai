@@ -14,6 +14,8 @@ I build Persian-first web apps, Telegram bots, and browser games with **Python, 
   <a href="https://github.com/saghafiaa120-ai/DarkCity"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/DarkCity/main/assets/icon-192.png" alt="دارک‌سیتی" title="دارک‌سیتی" width="76" height="76"></a>
   &nbsp;&nbsp;
   <a href="https://github.com/saghafiaa120-ai/media-player"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/media-player/main/assets/latte-logo.png" alt="Latte Music" title="Latte Music" width="76" height="76"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/saghafiaa120-ai/yar-zendegi"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/yar-zendegi/main/static/icon.png" alt="یار زندگی" title="یار زندگی" width="76" height="76"></a>
 </p>
 
 | Project | What it does | Built with |
