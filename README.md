@@ -34,3 +34,12 @@ I build Persian-first web apps, Telegram bots, and browser games with **Python, 
 - **[کتاب‌به‌کتاب](https://github.com/saghafiaa120-ai/ketabbeketab):** امانت و خریدوفروش کتاب با پنل کاربری و پیگیری درخواست‌ها.
 - **[دارک‌سیتی](https://github.com/saghafiaa120-ai/DarkCity):** بازی مافیای آفلاین، روی یک گوشی و بدون نیاز به راوی.
 - **[حلی‌بات](https://github.com/saghafiaa120-ai/Helli-bot):** مدیریت گروه تلگرام، آمار پیام‌ها و بازی‌های گروهی.
+
+
+## More public projects | پروژه‌های عمومی دیگر
+
+| Project | Description |
+| --- | --- |
+| [Yar-e Zendegi](https://github.com/saghafiaa120-ai/yar-zendegi) | Study planning and tracking · برنامه‌ریزی و ثبت مطالعه |
+| [Weekly Planner](https://github.com/saghafiaa120-ai/weekly_planner) | Offline weekly planner · برنامه‌ریز هفتگی آفلاین |
+| [Smart Auto Clicker](https://github.com/saghafiaa120-ai/Auto-clicker-extension) | Chromium browser automation extension · افزونهٔ اتوماسیون مرورگر |
