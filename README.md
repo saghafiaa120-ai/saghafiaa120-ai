@@ -1,45 +1,115 @@
-# Hi, I’m MohammadHossein Saghafi 👋
+<div align="center">
 
-![Illustrated coding banner for MohammadHossein Saghafi](assets/profile-banner.svg)
+# Hi, I'm MohammadHossein Saghafi 👋
 
-I build Persian-first web apps, Telegram bots, and browser games with **Python, Flask, MySQL, and JavaScript**. I also build desktop tools in **Rust**.
+<img src="assets/profile-banner.svg" alt="Illustrated coding banner" width="100%">
 
-![Animated highlights for web apps, Telegram bots and browser games](assets/profile-motion.svg)
+**Building Persian-first software · Web applications · Desktop tools · Automation**
+
+[Explore projects](#featured-projects) · [Tech stack](#tech-stack) · [فارسی](#persian)
+
+</div>
+
+## About me
+
+I build Persian-first web applications, Telegram bots, browser games and desktop tools, with a focus on practical interfaces, RTL experiences and application logic.
+
+<img src="assets/profile-motion.svg" alt="Animated highlights of web apps, Telegram bots and browser games" width="100%">
+
+## Tech stack
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-E5B900?style=for-the-badge&logo=javascript&logoColor=white">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+</p>
 
 ## Featured projects
 
-<p align="center">
-  <a href="https://github.com/saghafiaa120-ai/ketabbeketab"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/ketabbeketab/main/static/images/logo.png" alt="کتاب‌به‌کتاب" title="کتاب‌به‌کتاب" width="76" height="76"></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/saghafiaa120-ai/DarkCity"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/DarkCity/main/assets/icon-192.png" alt="دارک‌سیتی" title="دارک‌سیتی" width="76" height="76"></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/saghafiaa120-ai/media-player"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/media-player/main/assets/latte-logo.png" alt="Latte Music" title="Latte Music" width="76" height="76"></a>
-  &nbsp;&nbsp;
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/saghafiaa120-ai/media-player"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/media-player/main/assets/latte-logo.png" width="64" alt="Latte Music"></a>
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Latte Music](https://github.com/saghafiaa120-ai/media-player) · [Download for Windows](https://github.com/saghafiaa120-ai/media-player/releases/latest) | A local music player with library search, playlists, and a 10-band equalizer. | Rust · JavaScript |
-| [Ketab-be-Ketab](https://github.com/saghafiaa120-ai/ketabbeketab) | A Persian book-sharing platform for discovering books and managing loan and purchase requests. | Python · Flask · MySQL |
-| [DarkCity](https://github.com/saghafiaa120-ai/DarkCity) | An offline Mafia party game that runs on one phone and manages secret roles, night turns, and voting. | HTML · CSS · JavaScript |
-| [Helli Bot](https://github.com/saghafiaa120-ai/Helli-bot) | A Persian Telegram bot for group moderation, message statistics, and group games. | Python · aiogram · pytest |
+### [Latte Music](https://github.com/saghafiaa120-ai/media-player)
+
+Local music player with library search, playlists and a 10-band equalizer.
+
+`Rust` · `JavaScript`
+
+[Download for Windows](https://github.com/saghafiaa120-ai/media-player/releases/latest)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/saghafiaa120-ai/ketabbeketab"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/ketabbeketab/main/static/images/logo.png" width="64" alt="Ketab-be-Ketab"></a>
+
+### [Ketab-be-Ketab](https://github.com/saghafiaa120-ai/ketabbeketab)
+
+Persian book-sharing platform for lending, buying and discovering books.
+
+`Python` · `Flask` · `MySQL`
+
+[Explore repository](https://github.com/saghafiaa120-ai/ketabbeketab)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/saghafiaa120-ai/DarkCity"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/DarkCity/main/assets/icon-192.png" width="64" alt="DarkCity"></a>
+
+### [DarkCity](https://github.com/saghafiaa120-ai/DarkCity)
+
+Offline Mafia party game for a shared phone, with secret roles and voting.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Explore repository](https://github.com/saghafiaa120-ai/DarkCity)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/saghafiaa120-ai/Auto-clicker-extension"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/Auto-clicker-extension/master/assets/logo.webp" width="64" alt="Smart Auto Clicker"></a>
+
+### [Smart Auto Clicker](https://github.com/saghafiaa120-ai/Auto-clicker-extension)
+
+Offline Chromium browser automation extension.
+
+`JavaScript` · `Manifest V3`
+
+[Explore repository](https://github.com/saghafiaa120-ai/Auto-clicker-extension)
+</td>
+</tr>
+</table>
+
+## More projects
+
+| Project | Focus |
+| --- | --- |
+| [Yar-e Zendegi](https://github.com/saghafiaa120-ai/yar-zendegi) | Study planning and tracking |
+| [Helli Bot](https://github.com/saghafiaa120-ai/Helli-bot) | Persian Telegram group management and games |
+| [Weekly Planner](https://github.com/saghafiaa120-ai/weekly_planner) | Offline weekly organization |
 
 ---
 
+<a id="persian"></a>
+
 ## دربارهٔ من
 
-من محمدحسین ثقفی‌ام. وب‌اپ، ربات و بازی مرورگری فارسی می‌سازم و روی تجربهٔ کاربری راست‌به‌چپ و تست منطق برنامه کار می‌کنم. با Rust هم ابزار دسکتاپ می‌سازم.
+من محمدحسین ثقفی‌ام. وب‌اپلیکیشن، ربات تلگرام، بازی مرورگری و ابزار دسکتاپ می‌سازم؛ با تمرکز بر رابط فارسی، راست‌به‌چپ و تجربهٔ کاربری کاربردی.
 
-- **[Latte Music](https://github.com/saghafiaa120-ai/media-player):** پخش‌کنندهٔ موسیقی محلی برای ویندوز، با جست‌وجو، پلی‌لیست و اکولایزر ۱۰ باند. [دانلود نسخهٔ ویندوز](https://github.com/saghafiaa120-ai/media-player/releases/latest)
-- **[کتاب‌به‌کتاب](https://github.com/saghafiaa120-ai/ketabbeketab):** امانت و خریدوفروش کتاب با پنل کاربری و پیگیری درخواست‌ها.
-- **[دارک‌سیتی](https://github.com/saghafiaa120-ai/DarkCity):** بازی مافیای آفلاین، روی یک گوشی و بدون نیاز به راوی.
-- **[حلی‌بات](https://github.com/saghafiaa120-ai/Helli-bot):** مدیریت گروه تلگرام، آمار پیام‌ها و بازی‌های گروهی.
-
-
-## More public projects | پروژه‌های عمومی دیگر
-
-| Project | Description |
+| پروژه | معرفی |
 | --- | --- |
-| [Yar-e Zendegi](https://github.com/saghafiaa120-ai/yar-zendegi) | Study planning and tracking · برنامه‌ریزی و ثبت مطالعه |
-| [Weekly Planner](https://github.com/saghafiaa120-ai/weekly_planner) | Offline weekly planner · برنامه‌ریز هفتگی آفلاین |
-| [Smart Auto Clicker](https://github.com/saghafiaa120-ai/Auto-clicker-extension) | Chromium browser automation extension · افزونهٔ اتوماسیون مرورگر |
+| [Latte Music](https://github.com/saghafiaa120-ai/media-player) | پخش‌کنندهٔ موسیقی محلی |
+| [کتاب‌به‌کتاب](https://github.com/saghafiaa120-ai/ketabbeketab) | امانت و خریدوفروش کتاب |
+| [دارک‌سیتی](https://github.com/saghafiaa120-ai/DarkCity) | بازی مافیای آفلاین |
+| [اتوکلیکر هوشمند](https://github.com/saghafiaa120-ai/Auto-clicker-extension) | افزونهٔ اتوماسیون مرورگر |
+| [یار زندگی](https://github.com/saghafiaa120-ai/yar-zendegi) | برنامه‌ریزی و مدیریت مطالعه |
+| [حلی‌بات](https://github.com/saghafiaa120-ai/Helli-bot) | مدیریت گروه تلگرام |
+| [برنامه‌ساز هفتگی](https://github.com/saghafiaa120-ai/weekly_planner) | برنامه‌ریزی هفتگی آفلاین |
+
+<div align="center">
+
+[View all public repositories](https://github.com/saghafiaa120-ai?tab=repositories)
+
+</div>
