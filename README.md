@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/programmer-typing.svg" alt="Command prompt: MohammadHossein Saghafi — I am a programmer" width="760">
+<img src="https://readme-typing-svg.demolab.com?font=Consolas&size=24&duration=1800&pause=900&color=7EE787&background=0C1017&center=true&vCenter=true&width=720&height=90&lines=C%3A%5C%3E+Hello%21;Welcome+to+my+GitHub+profile%21;I+am+MohammadHossein+Saghafi;I+am+a+programmer" alt="Animated terminal greeting" width="720">
+
+<img src="assets/programmer-typing.svg?v=2" alt="Command prompt introduction" width="760">
 
 **Building Persian-first software · Web applications · Desktop tools · Automation**
 
