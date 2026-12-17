@@ -32,9 +32,14 @@ I build Persian-first web applications, Telegram bots, browser games and desktop
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/saghafiaa120-ai/Auto-clicker-extension"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/Auto-clicker-extension/master/assets/logo.webp" alt="Smart Auto Clicker" width="96"></a>
+  <a href="https://github.com/saghafiaa120-ai/media-player"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/media-player/main/assets/latte-logo.png" width="76" alt="Latte Music" title="Latte Music"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/saghafiaa120-ai/ketabbeketab"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/ketabbeketab/main/static/images/logo.png" width="76" alt="Ketab-be-Ketab" title="Ketab-be-Ketab"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/saghafiaa120-ai/DarkCity"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/DarkCity/main/assets/icon-192.png" width="76" alt="DarkCity" title="DarkCity"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/saghafiaa120-ai/Auto-clicker-extension"><img src="https://raw.githubusercontent.com/saghafiaa120-ai/Auto-clicker-extension/master/assets/logo.webp" width="76" alt="Smart Auto Clicker" title="Smart Auto Clicker"></a>
 </p>
-<p align="center"><a href="https://github.com/saghafiaa120-ai/Auto-clicker-extension"><strong>Smart Auto Clicker</strong></a></p>
 
 <table>
 <tr>
