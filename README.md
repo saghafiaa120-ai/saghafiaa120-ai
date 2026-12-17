@@ -4,6 +4,8 @@
 
 <img src="assets/profile-banner.svg" alt="Illustrated coding banner" width="100%">
 
+<img src="assets/programmer-typing.svg" alt="I am a programmer" width="520">
+
 **Building Persian-first software · Web applications · Desktop tools · Automation**
 
 [Explore projects](#featured-projects) · [Tech stack](#tech-stack) · [فارسی](#persian)
