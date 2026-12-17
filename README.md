@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi, I'm MohammadHossein Saghafi 👋
-
 <img src="assets/profile-banner.svg" alt="Illustrated coding banner" width="100%">
 
-<img src="assets/programmer-typing.svg" alt="I am a programmer" width="520">
+<img src="assets/programmer-typing.svg" alt="Command prompt: MohammadHossein Saghafi — I am a programmer" width="760">
 
 **Building Persian-first software · Web applications · Desktop tools · Automation**
 
